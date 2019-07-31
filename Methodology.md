@@ -1,0 +1,1 @@
+ This page will outline our structured latent variable model. 
