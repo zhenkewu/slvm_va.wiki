@@ -3,7 +3,7 @@
 
 * [Home][home]
 * [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Datasets and Guides][data files]
 
 [home]: https://github.com/zhenkewu/slvm_va/
 [techdocs]: https://github.com/zhenkewu/slvm_va/
