@@ -9,3 +9,5 @@ You can learn more about how this dataset was developed <a href=http://ghdx.heal
 # Data Freezes 
 
 This dataset is based on the PHMRC dataset. It includes the adult symptom and health care questions, but not the "open narrative" portions. It also includes regression (demographic & social) variables that we believe are relevant to this analysis. 
+
+The codebook for the data freezes can be found here. [https://github.com/zhenkewu/slvm_va/blob/master/data_files/data_dictionary.xlsx] 
