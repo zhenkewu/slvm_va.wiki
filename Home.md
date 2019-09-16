@@ -1,6 +1,6 @@
 # Welcome to the slvm_va wiki!
 
-
+This wiki page serves to document our progress in applying SLVM methods to survey data (specifically verbal autopsy datasets). 
 
 Additional References:
 * [Home][home]
